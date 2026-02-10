@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pricing | Test 123 Transport</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/public-styles.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="container">
+        <span>Serving San Diego County</span>
+        <span>Dispatch 24/7: <a href="tel:16195550100">(619) 555-0100</a></span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container">
+        <nav class="navbar">
+          <a class="brand" href="index.html">
+            Test 123 Transport
+            <small>Non-Emergency Medical Transportation</small>
+          </a>
+          <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="fleet.html">Fleet</a>
+            <a href="service-area.html">Service Area</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="book-ride.html">Book a Ride</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <a class="nav-cta" href="book-ride.html">Book a Ride</a>
+          <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </nav>
+        <div class="mobile-menu">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="fleet.html">Our Fleet</a>
+          <a href="service-area.html">Service Area</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="faq.html">FAQ</a>
+          <a href="book-ride.html">Book a Ride</a>
+          <a href="contact.html">Contact</a>
+          <a href="book-ride.html" class="nav-cta">Quick Booking</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="container">
+        <h1>Transparent pricing</h1>
+        <p>Clear rates, no surprises. Medicaid and insurance accepted.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="pricing-grid">
+          <div class="card">
+            <h3>Base fare</h3>
+            <p>$35 per trip</p>
+          </div>
+          <div class="card">
+            <h3>Per-mile rate</h3>
+            <p>$4.50 per mile</p>
+          </div>
+          <div class="card">
+            <h3>Wheelchair surcharge</h3>
+            <p>$12 per trip</p>
+          </div>
+          <div class="card">
+            <h3>Wait time</h3>
+            <p>$0.75 per minute after grace period</p>
+          </div>
+          <div class="card">
+            <h3>Insurance/Medicaid</h3>
+            <p>Accepted with prior authorization</p>
+          </div>
+          <div class="card">
+            <h3>Recurring discounts</h3>
+            <p>Ask about monthly dialysis packages</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-bg">
+      <div class="container split">
+        <div>
+          <h2>Fare estimator</h2>
+          <p>Get a quick estimate. Final pricing is confirmed by dispatch.</p>
+          <form id="fareEstimator" class="form-card">
+            <label for="estimateMiles">Estimated miles</label>
+            <input type="number" id="estimateMiles" step="0.1" required />
+            <label>
+              <input type="checkbox" id="estimateWheelchair" /> Wheelchair accessible
+            </label>
+            <button type="submit" class="btn btn-primary">Calculate fare</button>
+            <p id="estimateResult" class="form-message"></p>
+          </form>
+        </div>
+        <div class="card">
+          <h3>Need exact pricing?</h3>
+          <p>Call dispatch for a detailed estimate and insurance verification.</p>
+          <a class="btn btn-primary" href="tel:16195550100">Call (619) 555-0100</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h4>Test 123 Transport</h4>
+            <p>Reliable, safe, and compassionate NEMT service.</p>
+            <p><a href="tel:16195550100">(619) 555-0100</a></p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <p><a href="about.html">About Us</a></p>
+            <p><a href="services.html">Services</a></p>
+            <p><a href="fleet.html">Our Fleet</a></p>
+            <p><a href="faq.html">FAQ</a></p>
+          </div>
+          <div>
+            <h4>Resources</h4>
+            <p><a href="pricing.html">Pricing</a></p>
+            <p><a href="book-ride.html">Book a Ride</a></p>
+            <p><a href="careers.html">Careers</a></p>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <p><a href="privacy.html">Privacy Policy</a></p>
+            <p><a href="terms.html">Terms of Service</a></p>
+          </div>
+        </div>
+        <div class="footer-bottom">© 2026 Test 123 Transport. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <script src="../shared/js/utils.js"></script>
+    <script src="../shared/js/api.js"></script>
+    <script src="js/public-scripts.js"></script>
+  </body>
+</html>

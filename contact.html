@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us | Test 123 Transport</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/public-styles.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="container">
+        <span>Serving San Diego County</span>
+        <span>Dispatch 24/7: <a href="tel:16195550100">(619) 555-0100</a></span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container">
+        <nav class="navbar">
+          <a class="brand" href="index.html">
+            Test 123 Transport
+            <small>Non-Emergency Medical Transportation</small>
+          </a>
+          <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="fleet.html">Fleet</a>
+            <a href="service-area.html">Service Area</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="book-ride.html">Book a Ride</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <a class="nav-cta" href="book-ride.html">Book a Ride</a>
+          <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </nav>
+        <div class="mobile-menu">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="fleet.html">Our Fleet</a>
+          <a href="service-area.html">Service Area</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="faq.html">FAQ</a>
+          <a href="book-ride.html">Book a Ride</a>
+          <a href="contact.html">Contact</a>
+          <a href="book-ride.html" class="nav-cta">Quick Booking</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact dispatch</h1>
+        <p>We are here to help with scheduling, updates, or questions.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div class="form-card">
+          <h2>Send a message</h2>
+          <form id="contactForm">
+            <div class="form-row">
+              <div>
+                <label for="contactName">Full name</label>
+                <input type="text" id="contactName" required />
+              </div>
+              <div>
+                <label for="contactPhone">Phone number</label>
+                <input type="tel" id="contactPhone" required />
+              </div>
+            </div>
+            <label for="contactEmail">Email address</label>
+            <input type="email" id="contactEmail" required />
+            <label for="contactTopic">How can we help?</label>
+            <select id="contactTopic" required>
+              <option value="">Select a topic</option>
+              <option>New booking</option>
+              <option>Trip update</option>
+              <option>Billing question</option>
+              <option>Partnership request</option>
+            </select>
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" required></textarea>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send message</button>
+              <span class="form-message" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+        <div>
+          <div class="card">
+            <h3>Contact information</h3>
+            <p><strong>Dispatch:</strong> <a href="tel:16195550100">(619) 555-0100</a></p>
+            <p><strong>Email:</strong> dispatch@test123transport.com</p>
+            <p><strong>Office:</strong> 987 Harbor Blvd, San Diego, CA 92101</p>
+            <p><strong>Hours:</strong> 24/7 Dispatch</p>
+          </div>
+          <iframe
+            class="map-embed"
+            title="San Diego office"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3356.656379865067!2d-117.1720813!3d32.7157367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80d954a96d5d7a7b%3A0x28f7b8dc5e4f1b1a!2sSan%20Diego%2C%20CA!5e0!3m2!1sen!2sus!4v1700000000000"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h4>Test 123 Transport</h4>
+            <p>Reliable, safe, and compassionate NEMT service.</p>
+            <p><a href="tel:16195550100">(619) 555-0100</a></p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <p><a href="about.html">About Us</a></p>
+            <p><a href="services.html">Services</a></p>
+            <p><a href="fleet.html">Our Fleet</a></p>
+            <p><a href="faq.html">FAQ</a></p>
+          </div>
+          <div>
+            <h4>Resources</h4>
+            <p><a href="pricing.html">Pricing</a></p>
+            <p><a href="book-ride.html">Book a Ride</a></p>
+            <p><a href="careers.html">Careers</a></p>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <p><a href="privacy.html">Privacy Policy</a></p>
+            <p><a href="terms.html">Terms of Service</a></p>
+          </div>
+        </div>
+        <div class="footer-bottom">© 2026 Test 123 Transport. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <script src="../shared/js/utils.js"></script>
+    <script src="../shared/js/api.js"></script>
+    <script src="js/public-scripts.js"></script>
+  </body>
+</html>
